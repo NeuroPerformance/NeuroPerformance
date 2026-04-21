@@ -29,4 +29,4 @@
 * 🔗 **Projeler:** https://www.noroperformans.com (Yapım Aşamasında)
 * 📫 **İletişim:** yenibiryaklasim@gmail.com
 
-> *"Titreşimleri eyleme dönüştürülebilir içgörülere dönüştürüyoruz."*
+> *"İnsan beyninin potansiyelini performansa dönüştürüyoruz."*
